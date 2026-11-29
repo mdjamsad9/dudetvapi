@@ -477,7 +477,7 @@
   },
   {
     "id": 50043,
-    "title": "New York Knicks vs Miami Heat",
+    "title": "Washington Wizards vs Orlando Magic",
     "image": "o",
     "cat": "NBA",
     "eventInfo": {
@@ -494,9 +494,14 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
+      "SKY TOP EVENT",
       "NBA LIVE [FHD]"
     ],
     "formatsNew": [
+      {
+        "title": "SKY TOP EVENT",
+        "logo": ""
+      },
       {
         "title": "NBA LIVE [FHD]",
         "logo": ""
@@ -606,9 +611,19 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
+      "TSN SPORTS FHD",
+      "TSN4 SPORTS FHD",
       "NBA LIVE [FHD]"
     ],
     "formatsNew": [
+      {
+        "title": "TSN SPORTS FHD",
+        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
+      },
+      {
+        "title": "TSN4 SPORTS FHD",
+        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
+      },
       {
         "title": "NBA LIVE [FHD]",
         "logo": ""
@@ -837,29 +852,29 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "WILLOW - FHD",
+      "WILLOW FHD",
       "TNT SPORTS FHD",
-      "WILLOW - ALT",
+      "WILLOW ALT",
       "TAPMAD FHD",
       "TEN SPORTS HD",
       "SonyLiv (ENG)",
       "SonyLiv (HIN)",
-      "SonyLiv (TAM)",
       "SonyLiv (TEL)",
+      "SonyLiv (TAM)",
       "SonyLiv (KAN)"
     ],
     "formatsNew": [
       {
-        "title": "WILLOW - FHD",
-        "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png"
+        "title": "WILLOW FHD",
+        "logo": ""
       },
       {
         "title": "TNT SPORTS FHD",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10"
+        "logo": ""
       },
       {
-        "title": "WILLOW - ALT",
-        "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png"
+        "title": "WILLOW ALT",
+        "logo": ""
       },
       {
         "title": "TAPMAD FHD",
@@ -878,11 +893,11 @@
         "logo": ""
       },
       {
-        "title": "SonyLiv (TAM)",
+        "title": "SonyLiv (TEL)",
         "logo": ""
       },
       {
-        "title": "SonyLiv (TEL)",
+        "title": "SonyLiv (TAM)",
         "logo": ""
       },
       {
@@ -979,7 +994,8 @@
       "beIN ENGLISH FHD",
       "beIN SPORTS 1 FHD",
       "beIN SPORTS 3 FHD",
-      "SportDigital Fussball"
+      "SportDigital Fussball",
+      "CAZE TV FHD"
     ],
     "formatsNew": [
       {
@@ -996,41 +1012,6 @@
       },
       {
         "title": "SportDigital Fussball",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50091,
-    "title": "Real Madrid vs Deportivo Alavés",
-    "image": "o",
-    "cat": "LaLiga 🇪🇸",
-    "eventInfo": {
-      "teamA": "Real Madrid",
-      "teamB": "Alavés",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2829/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2885/image",
-      "eventName": "Real Madrid vs Deportivo Alavés",
-      "eventType": "null",
-      "eventBanner": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 20:00:00 +0000",
-      "endTime": "2026/11/28 22:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "beIN ENGLISH FHD",
-      "D SPORTS FHD",
-      "CAZE TV FHD"
-    ],
-    "formatsNew": [
-      {
-        "title": "beIN ENGLISH FHD",
-        "logo": ""
-      },
-      {
-        "title": "D SPORTS FHD",
         "logo": ""
       },
       {
@@ -1058,13 +1039,24 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "beIN ENGLISH FHD",
+      "DAZN SPORTS FHD",
+      "PARAMOUNT+ FHD",
       "FUBO SPORTS FHD",
-      "SPORT 1 CZ"
+      "beIN ENGLISH FHD",
+      "PEACOCK ES FHD",
+      "DAZN ITALIA FHD",
+      "FUBO SPORTS ALT",
+      "SPORT 1 CZ FHD",
+      "PARAMOUNT+ HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "beIN ENGLISH FHD",
+        "title": "DAZN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "PARAMOUNT+ FHD",
         "logo": ""
       },
       {
@@ -1072,35 +1064,31 @@
         "logo": ""
       },
       {
-        "title": "SPORT 1 CZ",
+        "title": "beIN ENGLISH FHD",
         "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50093,
-    "title": "Paris Saint-Germain vs Lorient",
-    "image": "o",
-    "cat": "Ligue 1 🇫🇷",
-    "eventInfo": {
-      "teamA": "PSG",
-      "teamB": "Lorient",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1644/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1656/image",
-      "eventName": "Paris Saint-Germain vs Lorient",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 19:45:00 +0000",
-      "endTime": "2026/11/28 21:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "beIN ESPNAOL FHD"
-    ],
-    "formatsNew": [
+      },
       {
-        "title": "beIN ESPNAOL FHD",
+        "title": "PEACOCK ES FHD",
+        "logo": ""
+      },
+      {
+        "title": "DAZN ITALIA FHD",
+        "logo": ""
+      },
+      {
+        "title": "FUBO SPORTS ALT",
+        "logo": ""
+      },
+      {
+        "title": "SPORT 1 CZ FHD",
+        "logo": ""
+      },
+      {
+        "title": "PARAMOUNT+ HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1198,102 +1186,6 @@
     ]
   },
   {
-    "id": 50373,
-    "title": "Ipswich Town vs Aston Villa",
-    "image": "o",
-    "cat": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Ipswich",
-      "teamB": "Aston Villa",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/32/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/40/image",
-      "eventName": "Ipswich Town vs Aston Villa",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 17:30:00 +0000",
-      "endTime": "2026/11/28 19:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "FUBO SPORTS FHD",
-      "USA NETWORK HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "FUBO SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "USA NETWORK HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50376,
-    "title": "Elche vs Atlético Madrid",
-    "image": "o",
-    "cat": "LaLiga 🇪🇸",
-    "eventInfo": {
-      "teamA": "Elche",
-      "teamB": "Atlético Madrid",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2846/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
-      "eventName": "Elche vs Atlético Madrid",
-      "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/11/28 17:30:00 +0000",
-      "endTime": "2026/11/28 19:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DAZN Multi Commentary",
-      "PREMIER SPORTS FHD",
-      "beIN ENGLISH FHD",
-      "ESPN DEPORTES HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DAZN Multi Commentary",
-        "logo": ""
-      },
-      {
-        "title": "PREMIER SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "beIN ENGLISH FHD",
-        "logo": ""
-      },
-      {
-        "title": "ESPN DEPORTES HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
     "id": 50377,
     "title": "Málaga vs Athletic Club",
     "image": "o",
@@ -1332,112 +1224,6 @@
     ]
   },
   {
-    "id": 50379,
-    "title": "Torino vs Lazio",
-    "image": "o",
-    "cat": "Serie A 🇮🇹",
-    "eventInfo": {
-      "teamA": "Torino",
-      "teamB": "Lazio",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2696/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
-      "eventName": "Torino vs Lazio",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 17:00:00 +0000",
-      "endTime": "2026/11/28 19:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PARAMOUNT+ FHD",
-      "FUBO SPORTS FHD",
-      "beIN ENGLISH FHD",
-      "PEACOCK ES FHD",
-      "DAZN ITALIA FHD",
-      "PARAMOUNT+ HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "PARAMOUNT+ FHD",
-        "logo": ""
-      },
-      {
-        "title": "FUBO SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "beIN ENGLISH FHD",
-        "logo": ""
-      },
-      {
-        "title": "PEACOCK ES FHD",
-        "logo": ""
-      },
-      {
-        "title": "DAZN ITALIA FHD",
-        "logo": ""
-      },
-      {
-        "title": "PARAMOUNT+ HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50381,
-    "title": "Stuttgart vs Eintracht Frankfurt",
-    "image": "o",
-    "cat": "Bundesliga 🇩🇪",
-    "eventInfo": {
-      "teamA": "Stuttgart",
-      "teamB": "Frankfurt",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2677/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2674/image",
-      "eventName": "VfB Stuttgart vs Eintracht Frankfurt",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 17:30:00 +0000",
-      "endTime": "2026/11/28 19:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SKY BUNDESLIGA FHD",
-      "PEACOCK ES FHD",
-      "DUDE Tv TV+ HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SKY BUNDESLIGA FHD",
-        "logo": ""
-      },
-      {
-        "title": "PEACOCK ES FHD",
-        "logo": ""
-      },
-      {
-        "title": "DUDE Tv TV+ HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
     "id": 50386,
     "title": "Le Mans vs LOSC Lille",
     "image": "o",
@@ -1456,11 +1242,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "DUDE Tv Live"
+      "DAZN SPORTS FHD",
+      "beIN SPORTS FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "DUDE Tv Live",
+        "title": "DAZN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "beIN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1484,11 +1280,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "DUDE Tv Live"
+      "DAZN SPORTS FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "DUDE Tv Live",
+        "title": "DAZN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1512,11 +1313,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "DUDE Tv Live"
+      "DAZN SPORTS FHD",
+      "beIN SPORTS FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "DUDE Tv Live",
+        "title": "DAZN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "beIN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1611,67 +1422,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "DUDE Tv Live"
+      "SKY BUNDESLIGA FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "DUDE Tv Live",
+        "title": "SKY BUNDESLIGA FHD",
         "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50439,
-    "title": "Vitória SC vs Estrela Amadora",
-    "image": "o",
-    "cat": "Liga Portugal",
-    "eventInfo": {
-      "teamA": "Vitória",
-      "teamB": "Estrela Amadora",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3009/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3035/image",
-      "eventName": "Vitória SC vs Estrela Amadora",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 20:30:00 +0000",
-      "endTime": "2026/11/28 22:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv Live"
-    ],
-    "formatsNew": [
+      },
       {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50440,
-    "title": "Académico Viseu vs Alverca",
-    "image": "o",
-    "cat": "Liga Portugal",
-    "eventInfo": {
-      "teamA": "Académico Viseu",
-      "teamB": "Alverca",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3022/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/190328/image",
-      "eventName": "Académico Viseu vs Alverca",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 18:00:00 +0000",
-      "endTime": "2026/11/28 20:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv Live"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv Live",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1700,400 +1460,6 @@
     "formatsNew": [
       {
         "title": "DUDE Tv Live",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50442,
-    "title": "Moreirense vs Santa Clara",
-    "image": "o",
-    "cat": "Liga Portugal",
-    "eventInfo": {
-      "teamA": "Moreirense",
-      "teamB": "Santa Clara",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3014/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3011/image",
-      "eventName": "Moreirense vs Santa Clara",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 15:30:00 +0000",
-      "endTime": "2026/11/28 17:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv Live"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50443,
-    "title": "Arouca vs Rio Ave",
-    "image": "o",
-    "cat": "Liga Portugal",
-    "eventInfo": {
-      "teamA": "Arouca",
-      "teamB": "Rio Ave",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/25777/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3036/image",
-      "eventName": "FC Arouca vs Rio Ave",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 15:30:00 +0000",
-      "endTime": "2026/11/28 17:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv Live"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50444,
-    "title": "PSV Eindhoven vs GA Eagles",
-    "image": "o",
-    "cat": "Eredivisie",
-    "eventInfo": {
-      "teamA": "PSV",
-      "teamB": "GA Eagles",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2952/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2979/image",
-      "eventName": "PSV Eindhoven vs GA Eagles",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 17:45:00 +0000",
-      "endTime": "2026/11/28 19:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SportDigital Fussball",
-      "LOW SERVER "
-    ],
-    "formatsNew": [
-      {
-        "title": "SportDigital Fussball",
-        "logo": ""
-      },
-      {
-        "title": "LOW SERVER ",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50445,
-    "title": "Excelsior vs SC Telstar",
-    "image": "o",
-    "cat": "Eredivisie",
-    "eventInfo": {
-      "teamA": "Excelsior",
-      "teamB": "Telstar",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2967/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2972/image",
-      "eventName": "Excelsior vs SC Telstar",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 15:30:00 +0000",
-      "endTime": "2026/11/28 17:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv Live"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50446,
-    "title": "Gaziantep vs Amedspor",
-    "image": "o",
-    "cat": "Super Lig",
-    "eventInfo": {
-      "teamA": "Gaziantep",
-      "teamB": "Amedspor",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5138/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/207011/image",
-      "eventName": "Gaziantep FK vs Amedspor",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 16:00:00 +0000",
-      "endTime": "2026/11/28 18:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv Live"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50448,
-    "title": "Al-Ahli vs Al-Taawoun",
-    "image": "o",
-    "cat": "Pro League 🇸🇦",
-    "eventInfo": {
-      "teamA": "Al-Ahli",
-      "teamB": "Al-Taawoun",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/56021/image",
-      "eventName": "Al-Ahli vs Al-Taawoun",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 17:30:00 +0000",
-      "endTime": "2026/11/28 19:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DAZN SPORTS FHD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DAZN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50451,
-    "title": "Rangers vs Falkirk",
-    "image": "o",
-    "cat": "Scottish Premiership",
-    "eventInfo": {
-      "teamA": "Rangers",
-      "teamB": "Falkirk",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2351/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2363/image",
-      "eventName": "Rangers vs Falkirk FC",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 15:00:00 +0000",
-      "endTime": "2026/11/28 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv Live",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50455,
-    "title": "QPR vs Sheffield United",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "QPR",
-      "teamB": "Sheffield Utd",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
-      "eventName": "Queens Park Rangers vs Sheffield United",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 15:00:00 +0000",
-      "endTime": "2026/11/28 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv Live",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50457,
-    "title": "Derby County vs Watford",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Derby",
-      "teamB": "Watford",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/24/image",
-      "eventName": "Derby County vs Watford",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 15:00:00 +0000",
-      "endTime": "2026/11/28 17:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv Live",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50458,
-    "title": "Birmingham vs Bolton Wanderers",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Birmingham",
-      "teamB": "Bolton",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5/image",
-      "eventName": "Birmingham vs Bolton Wanderers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 15:00:00 +0000",
-      "endTime": "2026/11/28 17:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv Live",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50462,
-    "title": "Eibar vs Burgos",
-    "image": "o",
-    "cat": "LaLiga 2",
-    "eventInfo": {
-      "teamA": "Eibar",
-      "teamB": "Burgos",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2839/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2854/image",
-      "eventName": "Eibar vs Burgos Club de Fútbol",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 17:30:00 +0000",
-      "endTime": "2026/11/28 19:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Laliga Hypermotion ES"
-    ],
-    "formatsNew": [
-      {
-        "title": "Laliga Hypermotion ES",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50463,
-    "title": "Albacete vs Tenerife",
-    "image": "o",
-    "cat": "LaLiga 2",
-    "eventInfo": {
-      "teamA": "Albacete",
-      "teamB": "Tenerife",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2848/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
-      "eventName": "Albacete Balompié vs CD Tenerife",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 15:15:00 +0000",
-      "endTime": "2026/11/28 17:15:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Laliga Hypermotion ES"
-    ],
-    "formatsNew": [
-      {
-        "title": "Laliga Hypermotion ES",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50464,
-    "title": "Las Palmas vs Andorra",
-    "image": "o",
-    "cat": "LaLiga 2",
-    "eventInfo": {
-      "teamA": "Las Palmas",
-      "teamB": "Andorra",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/6577/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/324871/image",
-      "eventName": "UD Las Palmas vs Andorra",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 13:00:00 +0000",
-      "endTime": "2026/11/28 15:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Laliga Hypermotion ES"
-    ],
-    "formatsNew": [
-      {
-        "title": "Laliga Hypermotion ES",
         "logo": ""
       }
     ]
@@ -2132,90 +1498,6 @@
       },
       {
         "title": "TENNIS TV DE AQ",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50472,
-    "title": "Leicester City vs Mansfield Town",
-    "image": "o",
-    "cat": "League One 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Leicester City",
-      "teamB": "Mansfield Town",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/31/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/70/image",
-      "eventName": "Leicester City vs Mansfield Town",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 15:00:00 +0000",
-      "endTime": "2026/11/28 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50473,
-    "title": "St. Mirren vs Kilmarnock",
-    "image": "o",
-    "cat": "Scottish Premiership",
-    "eventInfo": {
-      "teamA": "St. Mirren",
-      "teamB": "Kilmarnock",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2359/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2347/image",
-      "eventName": "St. Mirren vs Kilmarnock",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 15:00:00 +0000",
-      "endTime": "2026/11/28 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SD STREAM"
-    ],
-    "formatsNew": [
-      {
-        "title": "SD STREAM",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50474,
-    "title": "Dundee United vs St. Johnstone",
-    "image": "o",
-    "cat": "Scottish Premiership",
-    "eventInfo": {
-      "teamA": "Dundee United",
-      "teamB": "St. Johnstone",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2349/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2348/image",
-      "eventName": "Dundee United vs St. Johnstone",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/11/28 15:00:00 +0000",
-      "endTime": "2026/11/28 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SD STREAM"
-    ],
-    "formatsNew": [
-      {
-        "title": "SD STREAM",
         "logo": ""
       }
     ]
@@ -2366,11 +1648,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "DEFAULT"
+      "DUDE Tv TV",
+      "SD STREAM",
+      "DUDE Tv TV Live [FHD]",
+      "MLS HD"
     ],
     "formatsNew": [
       {
-        "title": "DEFAULT",
+        "title": "DUDE Tv TV",
+        "logo": ""
+      },
+      {
+        "title": "SD STREAM",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv TV Live [FHD]",
+        "logo": ""
+      },
+      {
+        "title": "MLS HD",
         "logo": ""
       }
     ]
