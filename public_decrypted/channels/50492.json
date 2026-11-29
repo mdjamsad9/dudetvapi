@@ -1,8 +1,64 @@
 [
   {
+    "name": "CrexiFy TV",
+    "link": "https://chatgpt.hereisman.net/playlist/61404/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+    "scheme": 0,
     "api": "",
-    "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
-    "title": "DUDE Tv Live",
+    "tokenApi": "",
+    "hasHeader": false,
+    "hasVpnDetection": false,
+    "title": "DUDE Tv TV",
     "type": "0"
+  },
+  {
+    "name": "CrexiFy TV 2",
+    "link": "https://chatgpt.hereisman.net/playlist/61403/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+    "scheme": 0,
+    "api": "",
+    "tokenApi": "",
+    "hasHeader": false,
+    "hasVpnDetection": false,
+    "title": "DUDE Tv TV 2",
+    "type": "0"
+  },
+  {
+    "name": "FHD SERVER",
+    "link": "https://taifood-blog.asia/embed/nfl/2026-11-29/bal-hou",
+    "scheme": 0,
+    "api": "",
+    "tokenApi": {
+      "url": "",
+      "api": "https://taifood-blog.asia/embed/nfl/2026-11-29/bal-hou",
+      "type": "embed",
+      "link_key": "playback_url",
+      "default_string": "N8x7Y%m+6n",
+      "request_type": "get",
+      "request_body_type": "text",
+      "ip_api": "https://api.ipify.org/"
+    },
+    "hasHeader": false,
+    "hasVpnDetection": false,
+    "title": "FHD SERVER",
+    "type": "2"
+  },
+  {
+    "name": "SD SERVER",
+    "link": "https://taifood-blog.asia/embed/nfl/2026-11-29/bal-hou_540p",
+    "scheme": 0,
+    "api": "",
+    "tokenApi": {
+      "url": "",
+      "api": "https://taifood-blog.asia/embed/nfl/2026-11-29/bal-hou_540p",
+      "type": "embed",
+      "link_key": "playback_url",
+      "default_string": "N8x7Y%m+6n",
+      "request_type": "get",
+      "request_body_type": "text",
+      "ip_api": "https://api.ipify.org/"
+    },
+    "hasHeader": false,
+    "hasVpnDetection": false,
+    "title": "SD SERVER",
+    "type": "2"
   }
 ]
