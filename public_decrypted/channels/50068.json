@@ -1,64 +1,62 @@
 [
   {
-    "name": "HD SERVER 1",
+    "api": "ee22398658e5e16fecbaeb7aa1e058f9:d4f80b13f02ae3c132cbecd5f85eee91",
+    "link": "https://otte.live.fly.ww.aiv-cdn.net/live/clients/dash/enc/6b2nzmtpzf/out/v1/ec8178843ec64eb39df250b6468d04a3/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "logo": "",
+    "title": "FOX NFL (Multi Audio)",
+    "type": "1"
+  },
+  {
+    "id": 1,
+    "title": "NFL GAMEPASS FHD",
+    "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ddxjv5knsf/out/v1/bcdeb709fd3a49debeee56d28534daef/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "api": "dd7f6a2b40cded8b8a70cc7f4aad68fe:0d1a29e3864f581fd23ec38e9ebc4c08",
+    "type": "1",
+    "webLink": "",
+    "defaultLanguage": "",
+    "geo": "ALL",
+    "quality": ""
+  },
+  {
+    "api": "",
     "link": "https://chatgpt.hereisman.net/playlist/61405/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-    "scheme": 0,
-    "api": "",
-    "tokenApi": "",
-    "hasHeader": false,
-    "hasVpnDetection": false,
-    "title": "HD SERVER 1",
+    "logo": "",
+    "title": "NFL SERVER HD",
     "type": "0"
   },
   {
-    "name": "HD SERVER 2",
+    "api": "",
     "link": "https://chatgpt.hereisman.net/playlist/61406/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-    "scheme": 0,
-    "api": "",
-    "tokenApi": "",
-    "hasHeader": false,
-    "hasVpnDetection": false,
-    "title": "HD SERVER 2",
+    "logo": "",
+    "title": "NFL SERVER HD2",
     "type": "0"
   },
   {
-    "name": "SD SERVER",
-    "link": "https://taifood-blog.asia/embed/nfl/2026-11-29/atl-min",
-    "scheme": 0,
     "api": "",
-    "tokenApi": {
-      "url": "",
-      "api": "https://taifood-blog.asia/embed/nfl/2026-11-29/atl-min",
-      "type": "embed",
-      "link_key": "playback_url",
-      "default_string": "N8x7Y%m+6n",
-      "request_type": "get",
-      "request_body_type": "text",
-      "ip_api": "https://api.ipify.org/"
-    },
-    "hasHeader": false,
-    "hasVpnDetection": false,
-    "title": "SD SERVER",
+    "link": "https://taifood-blog.asia/embed/nfl/2026-11-29/atl-min",
+    "logo": "",
+    "title": "NFL SERVER (FHD)",
     "type": "2"
   },
   {
-    "name": "SD SERVER 2",
-    "link": "https://taifood-blog.asia/embed/nfl/2026-11-29/atl-min_540p",
-    "scheme": 0,
     "api": "",
-    "tokenApi": {
-      "url": "",
-      "api": "https://taifood-blog.asia/embed/nfl/2026-11-29/atl-min_540p",
-      "type": "embed",
-      "link_key": "playback_url",
-      "default_string": "N8x7Y%m+6n",
-      "request_type": "get",
-      "request_body_type": "text",
-      "ip_api": "https://api.ipify.org/"
-    },
-    "hasHeader": false,
-    "hasVpnDetection": false,
-    "title": "SD SERVER 2",
+    "link": "https://taifood-blog.asia/embed/nfl/2026-11-29/atl-min_540p",
+    "logo": "",
+    "title": "NFL SERVER (HD)",
     "type": "2"
+  },
+  {
+    "api": "",
+    "link": "https://chatgpt.hereisman.net/playlist/61432/load-playlist?|Referer=https://gooz.aapmains.net",
+    "logo": "",
+    "title": "HD QUALITY",
+    "type": "0"
+  },
+  {
+    "api": "",
+    "link": "http://193.47.62.50/hls/GGGGAAAQAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+    "logo": "",
+    "title": "LOW QUALITY",
+    "type": "0"
   }
 ]
